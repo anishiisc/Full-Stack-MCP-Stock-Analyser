@@ -1,0 +1,33 @@
+stock_analyzer/
+│
+├── analyzer.py
+├── llm_reporter.py
+├── main.py
+│
+├── mcp_server/
+│   ├── __init__.py
+│   ├── server.py               # UPDATED (adds CORS + /download_report)
+│   ├── mcp_params.py
+│   ├── templates.py
+│   └── traders.py
+│
+├── report_pdf.py               # NEW (PDF generation helper)
+├── reports/                    # charts + cached PDFs
+│
+├── requirements.txt            # ensure: fastapi, uvicorn, reportlab
+├── .env
+│
+└── frontend/                   # NEW Next.js 14 app
+    ├── package.json
+    ├── next.config.js
+    ├── postcss.config.js
+    ├── tailwind.config.ts
+    ├── tsconfig.json
+    ├── app/
+    │   ├── globals.css
+    │   └── page.tsx
+    └── components/
+        └── AnalyzerForm.tsx
+
+
+

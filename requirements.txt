@@ -1,0 +1,12 @@
+yfinance
+pandas
+numpy
+matplotlib
+python-dotenv
+openai
+tabulate
+fastapi
+uvicorn
+reportlab
+
+
